@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Petit Chef Bot",
+    "slug": "petit-chef-bot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "petitchefbot",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A2540"
+    },
+    "android": {
+      "package": "com.njoumba.petitchefbot",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.njoumba.petitchefbot",
+      "buildNumber": "1.0.0"
+    },
+    "plugins": []
+  }
+}
