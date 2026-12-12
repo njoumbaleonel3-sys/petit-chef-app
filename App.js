@@ -67,6 +67,7 @@ export default function App() {
   const [maReponse, setMaReponse] = useState('');
   const [stats, setStats] = useState({ total: 0, auto: 0, temps: '0s' });
 
+  // VERIFIE EN ARRIERE-PLAN SI DEJA CONNECTE
   useEffect(() => {
     async function verifierConnexion() {
       try {
@@ -96,6 +97,9 @@ export default function App() {
     }
   }
 
+  // CONNEXION REELLE META - EN ARRIERE-PLAN
+  // Ca ouvre Meta, tu autorises, Meta renvoie au serveur, le serveur te marque connecte
+  // Toi tu restes dans l appli, le reste se passe en arriere-plan
   function connecterWhatsApp() {
     if (!numero) { setErreur('Mets ton numero WhatsApp Business d abord'); return; }
     setErreur('');
