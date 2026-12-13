@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "Petit Chef Bot",
+    "owner": "njoumbas-team",
     "slug": "petit-chef-bot-",
     "version": "1.0.0",
     "orientation": "portrait",
