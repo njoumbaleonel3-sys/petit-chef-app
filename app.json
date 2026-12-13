@@ -1,14 +1,16 @@
 {
   "expo": {
     "name": "Petit Chef Bot",
-    "owner": "njoumbas-team",
     "slug": "petit-chef-bot-kwkhcf84hazo0krzlgkw",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "petitchefbot",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "icon": "./icon.png",
     "splash": {
-      "backgroundColor": "#0f172a"
+      "image": "./splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#0A2540"
     },
     "ios": {
       "supportsTablet": true,
@@ -16,12 +18,26 @@
     },
     "android": {
       "package": "com.njoumbas.petitchefbot",
-      "versionCode": 1
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#0A2540"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./icon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
     },
     "extra": {
       "eas": {
         "projectId": "e91b5d39-fec7-462f-bef1-1719747c83fc"
       }
-    }
+    },
+    "owner": "njoumbas-team"
   }
 }
