@@ -6,6 +6,9 @@
     "orientation": "portrait",
     "scheme": "petitchefbot",
     "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.njoumbas.petitchefbot"
