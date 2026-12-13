@@ -18,6 +18,7 @@
     },
     "android": {
       "package": "com.njoumbas.petitchefbot",
+      "minSdkVersion": 21,
       "adaptiveIcon": {
         "foregroundImage": "./icon.png",
         "backgroundColor": "#0A2540"
