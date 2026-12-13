@@ -18,6 +18,7 @@
     },
     "android": {
       "package": "com.njoumbas.petitchefbot",
+      "minSdkVersion": 21,
       "adaptiveIcon": {
         "foregroundImage": "./icon.png",
         "backgroundColor": "#0A2540"
@@ -26,12 +27,6 @@
     },
     "web": {
       "favicon": "./icon.png"
-    },
-    "plugins": [
-      "expo-router"
-    ],
-    "experiments": {
-      "typedRoutes": true
     },
     "extra": {
       "eas": {
