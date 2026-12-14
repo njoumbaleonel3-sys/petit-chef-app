@@ -22,8 +22,7 @@
       "adaptiveIcon": {
         "foregroundImage": "./icon.png",
         "backgroundColor": "#0A2540"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
     "web": {
       "favicon": "./icon.png"
