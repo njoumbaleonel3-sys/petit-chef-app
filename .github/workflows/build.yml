@@ -31,7 +31,7 @@ jobs:
         run: npm install
 
       - name: Installer babel-preset-expo manquant
-        run: npm install --save-dev babel-preset-expo @babel/plugin-transform-class-properties @babel/plugin-transform-private-methods @babel/plugin-transform-private-property-in-object
+        run: npm install --save-dev babel-preset-expo
 
       - name: Créer le dossier Android
         run: npx expo prebuild --platform android --clean
