@@ -1,5 +1,6 @@
 {
   "expo": {
+    "jsEngine": "jsc",
     "name": "Petit Chef Bot",
     "slug": "petit-chef-bot-kwkhcf84hazo0krzlgkw",
     "version": "1.0.0",
