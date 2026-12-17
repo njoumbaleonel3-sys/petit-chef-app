@@ -26,6 +26,11 @@
         }
       ]
     ],
+    "extra": {
+      "eas": {
+        "projectId": "1da68eff-5daf-4455-82cc-2c4827a7613d"
+      }
+    },
     "owner": "njoumba"
   }
 }
