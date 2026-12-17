@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Petit Chef Bot",
-    "slug": "application-petit-chef",
+    "slug": "petit-chef-bot-kwkhcf84hazo0krzlgkw",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "petitchefbot",
@@ -28,7 +28,7 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "0917bf99-2c24-487e-ab24-2e173afe80f8"
+        "projectId": "e91b5d39-fec7-462f-bef1-1719747c83fc"
       }
     },
     "owner": "njoumbas-team"
