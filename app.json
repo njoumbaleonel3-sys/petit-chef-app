@@ -1,27 +1,36 @@
 {
-  "cli": {
-    "version": ">= 5.9.1",
-    "appVersionSource": "remote"
-  },
-  "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
+  "expo": {
+    "name": "Petit Chef Bot",
+    "slug": "petit-chef-bot-kwkhcf84hazo0krzlgkw",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "petitchefbot",
+    "userInterfaceStyle": "dark",
+    "icon": "./icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.njoumbas.petitchefbot"
     },
-    "preview": {
-      "distribution": "internal",
-      "android": {
-        "buildType": "apk"
+    "android": {
+      "package": "com.njoumbas.petitchefbot"
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0A2540"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e91b5d39-fec7-462f-bef1-1719747c83fc"
       }
     },
-    "production": {
-      "autoIncrement": true,
-      "android": {
-        "buildType": "app-bundle"
-      }
-    }
-  },
-  "submit": {
-    "production": {}
+    "owner": "njoumbas-team"
   }
 }
